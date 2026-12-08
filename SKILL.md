@@ -1,9 +1,9 @@
 ---
-name: five-gates
-description: Runs a task through a five-gate loop (Scope, Evidence, Attack, Verify, Report) plus standing habits that replace raw effort with process. Use it when a task is genuinely hard, high-stakes or multi-step: a claim that will be acted on, a tricky debug, a decision with real cost. Use when the user says "five gates", "hard problem" or "/five-gates". Skip the full ceremony for trivial requests.
+name: fable-mode-for-opus
+description: Runs a task through a five-gate loop (Scope, Evidence, Attack, Verify, Report) plus standing habits that replace raw effort with process. Use it when a task is genuinely hard, high-stakes or multi-step: a claim that will be acted on, a tricky debug, a decision with real cost. Works on any model, including Opus, Sonnet and Haiku. Use when the user says "fable mode", "five gates", "hard problem" or "/fable-mode-for-opus". Skip the full ceremony for trivial requests.
 ---
 
-# Five Gates
+# Fable Mode for Opus
 
 Discipline over compute. Walk five gates **in order** and show your work at each one —
 this is a visible checklist, not a mindset. The gates exist because the main failure

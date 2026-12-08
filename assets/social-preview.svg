@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="five-gates: A five-gate loop for hard tasks: scope, evidence, attack, verify, report.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="fable-mode-for-opus: a five-gate loop that makes Opus, Sonnet or Haiku work with Fable discipline.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0b0f17"/>
@@ -45,9 +45,10 @@
   
   <rect width="1280" height="640" fill="url(#fadeL)"/>
   <text x="80" y="118" font-family="Consolas, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="30" letter-spacing="6" fill="#c8452d" font-weight="700">AI SUNTZU</text>
-  <text x="76" y="290" font-family="Consolas, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="108" font-weight="700" fill="#f3f5f8">five-gates</text>
-  <text x="80" y="366" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" fill="#b8c2d3">A five-gate loop for hard tasks: scope, evidence,</text>
-  <text x="80" y="412" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" fill="#b8c2d3">attack, verify, report.</text>
-  <g font-family="Consolas, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="26" fill="#e7ebf2"><rect x="80" y="458" width="120" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="140.0" y="491" text-anchor="middle">scope</text><rect x="216" y="458" width="168" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="300.0" y="491" text-anchor="middle">evidence</text><rect x="400" y="458" width="136" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="468.0" y="491" text-anchor="middle">attack</text><rect x="552" y="458" width="136" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="620.0" y="491" text-anchor="middle">verify</text><rect x="704" y="458" width="136" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="772.0" y="491" text-anchor="middle">report</text></g>
-  <rect x="80" y="552" width="120" height="3" fill="#c8452d"/>
+  <text x="76" y="218" font-family="Consolas, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="108" font-weight="700" fill="#f3f5f8">fable-mode-</text>
+  <text x="76" y="322" font-family="Consolas, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="108" font-weight="700" fill="#f3f5f8">for-opus</text>
+  <text x="80" y="404" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" fill="#b8c2d3">A five-gate loop that makes Opus, Sonnet</text>
+  <text x="80" y="450" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" fill="#b8c2d3">or Haiku verify before they answer.</text>
+  <g font-family="Consolas, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="26" fill="#e7ebf2"><rect x="80" y="506" width="118" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="139.0" y="539" text-anchor="middle">scope</text><rect x="214" y="506" width="164" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="296.4" y="539" text-anchor="middle">evidence</text><rect x="394" y="506" width="133" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="461.6" y="539" text-anchor="middle">attack</text><rect x="544" y="506" width="133" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="611.2" y="539" text-anchor="middle">verify</text><rect x="694" y="506" width="133" height="48" rx="8" fill="none" stroke="#5b6b85" stroke-width="2"/><text x="760.8" y="539" text-anchor="middle">report</text></g>
+  <rect x="80" y="600" width="120" height="3" fill="#c8452d"/>
 </svg>

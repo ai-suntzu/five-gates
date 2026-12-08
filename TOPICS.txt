@@ -1,8 +1,10 @@
 claude-code
 claude-skills
-ai-agents
+claude-opus
 agent-skills
+ai-agents
 prompt-engineering
 agentic-workflows
 verification
+reduce-hallucinations
 sun-tzu
